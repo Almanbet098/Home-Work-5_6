@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "name": "Almanbet Toktosunov",
+      "email": "baitursuigunbaev1@gmail.com",
+      "password": "qwerty123",
+      "confirmPassword": "qwerty123",
+      "age": "17",
+      "agree": false,
+      "id": "GgsbGu16-R0"
+    },
+    {
+      "name": "Almanbet Toktosunov",
+      "email": "baitursuigunbaev1@gmail.com",
+      "password": "qwerty",
+      "confirmPassword": "qwerty",
+      "age": 19,
+      "agree": true,
+      "id": "egy66oTycKc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
